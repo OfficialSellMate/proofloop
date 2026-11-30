@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — ProofLoop</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2457F5">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-projects" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-clients" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 0 1 4.5 5.5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  </svg>
+
+  <!-- Desktop sidebar (hidden on phones) -->
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark"></span>ProofLoop</a>
+    <nav aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-dashboard"/></svg>Dashboard</a>
+      <a class="nav-link" href="projects.html" aria-current="page"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-projects"/></svg>Projects</a>
+      <a class="nav-link" href="clients.html"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-clients"/></svg>Clients</a>
+      <a class="nav-link" href="settings.html"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-settings"/></svg>Settings</a>
+    </nav>
+    <div class="sidebar-footer">
+      <a class="btn btn-secondary btn-block" href="login.html">Sign out</a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+
+    <header class="topbar">
+      <a class="brand" href="dashboard.html"><span class="brand-mark"></span>ProofLoop</a>
+    </header>
+
+    <main id="main" class="page">
+
+      <p class="notice" role="note">Sample data: these projects are examples. Search, filter and saving do not work yet, and every project opens the same sample page.</p>
+
+      <div class="page-header">
+        <div>
+          <h1>Projects</h1>
+          <p>All your client projects in one place.</p>
+        </div>
+        <a class="btn btn-primary" href="#new-project">New project</a>
+      </div>
+
+      <!-- SEARCH + FILTER (layout only) -->
+      <form class="toolbar" role="search" onsubmit="return false">
+        <div>
+          <label class="visually-hidden" for="project-search">Search projects</label>
+          <input class="input" id="project-search" type="search" placeholder="Search projects">
+        </div>
+        <div>
+          <label class="visually-hidden" for="project-filter">Filter by status</label>
+          <select class="select" id="project-filter">
+            <option>All statuses</option>
+            <option>Draft</option>
+            <option>Active</option>
+            <option>Awaiting approval</option>
+            <option>Completed</option>
+          </select>
+        </div>
+      </form>
+
+      <!-- PROJECT LIST: cards on phones -->
+      <section class="section" aria-label="Project list">
+        <div class="only-mobile">
+          <a class="list-item" href="project.html">
+            <p class="list-item-title">Acme brand identity</p>
+            <div class="list-item-meta"><span>Acme Co. &middot; Due Nov 28</span><span class="badge badge-warning">Awaiting approval</span></div>
+          </a>
+          <a class="list-item" href="project.html">
+            <p class="list-item-title">Bloom Studio website</p>
+            <div class="list-item-meta"><span>Bloom Studio &middot; Due Dec 4</span><span class="badge badge-active">Active</span></div>
+          </a>
+          <a class="list-item" href="project.html">
+            <p class="list-item-title">Juniper logo refresh</p>
+            <div class="list-item-meta"><span>Juniper Ltd &middot; Due Dec 11</span><span class="badge badge-warning">Awaiting approval</span></div>
+          </a>
+          <a class="list-item" href="project.html">
+            <p class="list-item-title">Northwind packaging</p>
+            <div class="list-item-meta"><span>Northwind Foods &middot; Due Dec 18</span><span class="badge badge-active">Active</span></div>
+          </a>
+          <a class="list-item" href="project.html">
+            <p class="list-item-title">Harbor Cafe menu design</p>
+            <div class="list-item-meta"><span>Harbor Cafe &middot; Done Nov 10</span><span class="badge badge-success">Completed</span></div>
+          </a>
+          <a class="list-item" href="project.html">
+            <p class="list-item-title">Elm &amp; Oak landing page</p>
+            <div class="list-item-meta"><span>Elm &amp; Oak &middot; Done Oct 30</span><span class="badge badge-success">Completed</span></div>
+          </a>
+        </div>
+
+        <!-- PROJECT LIST: table on desktop -->
+        <div class="only-desktop">
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Project</th><th>Client</th><th>Due</th><th>Budget</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td><a href="project.html">Acme brand identity</a></td><td>Acme Co.</td><td>Nov 28</td><td>$1,800</td><td><span class="badge badge-warning">Awaiting approval</span></td></tr>
+                <tr><td><a href="project.html">Bloom Studio website</a></td><td>Bloom Studio</td><td>Dec 4</td><td>$2,400</td><td><span class="badge badge-active">Active</span></td></tr>
+                <tr><td><a href="project.html">Juniper logo refresh</a></td><td>Juniper Ltd</td><td>Dec 11</td><td>$650</td><td><span class="badge badge-warning">Awaiting approval</span></td></tr>
+                <tr><td><a href="project.html">Northwind packaging</a></td><td>Northwind Foods</td><td>Dec 18</td><td>$1,200</td><td><span class="badge badge-active">Active</span></td></tr>
+                <tr><td><a href="project.html">Harbor Cafe menu design</a></td><td>Harbor Cafe</td><td>Nov 10</td><td>$400</td><td><span class="badge badge-success">Completed</span></td></tr>
+                <tr><td><a href="project.html">Elm &amp; Oak landing page</a></td><td>Elm &amp; Oak</td><td>Oct 30</td><td>$900</td><td><span class="badge badge-success">Completed</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW PROJECT FORM (layout preview only; will become its own flow when data is connected) -->
+      <section class="section" id="new-project">
+        <h2>Create a project</h2>
+        <div class="card">
+          <form onsubmit="return false">
+            <div class="form-grid">
+              <div class="form-group span-2">
+                <label class="label" for="np-title">Project title</label>
+                <input class="input" id="np-title" type="text" placeholder="e.g. Brand identity for Acme" required>
+              </div>
+              <div class="form-group">
+                <label class="label" for="np-client">Client</label>
+                <select class="select" id="np-client">
+                  <option>Acme Co.</option>
+                  <option>Bloom Studio</option>
+                  <option>Juniper Ltd</option>
+                  <option>Northwind Foods</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="label" for="np-status">Status</label>
+                <select class="select" id="np-status">
+                  <option>Draft</option>
+                  <option>Active</option>
+                  <option>Awaiting approval</option>
+                  <option>Completed</option>
+                </select>
+              </div>
+              <div class="form-group span-2">
+                <label class="label" for="np-description">Description</label>
+                <textarea class="textarea" id="np-description"></textarea>
+              </div>
+              <div class="form-group">
+                <label class="label" for="np-budget">Budget</label>
+                <input class="input" id="np-budget" type="number" inputmode="decimal" min="0" step="0.01">
+              </div>
+              <div class="form-group"></div>
+              <div class="form-group">
+                <label class="label" for="np-start">Start date</label>
+                <input class="input" id="np-start" type="date">
+              </div>
+              <div class="form-group">
+                <label class="label" for="np-delivery">Delivery date</label>
+                <input class="input" id="np-delivery" type="date">
+              </div>
+              <div class="form-group span-2">
+                <label class="label" for="np-scope">Project scope</label>
+                <textarea class="textarea" id="np-scope"></textarea>
+              </div>
+              <div class="form-group">
+                <label class="label" for="np-included">Included deliverables</label>
+                <textarea class="textarea" id="np-included" aria-describedby="np-included-hint"></textarea>
+                <p class="field-hint" id="np-included-hint">One per line.</p>
+              </div>
+              <div class="form-group">
+                <label class="label" for="np-excluded">Excluded deliverables</label>
+                <textarea class="textarea" id="np-excluded" aria-describedby="np-excluded-hint"></textarea>
+                <p class="field-hint" id="np-excluded-hint">One per line.</p>
+              </div>
+            </div>
+            <!-- Not connected yet -->
+            <button class="btn btn-primary" type="button" aria-disabled="true">Save project</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="dashboard.html"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-dashboard"/></svg>Dashboard</a>
+    <a href="projects.html" aria-current="page"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-projects"/></svg>Projects</a>
+    <a href="clients.html"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-clients"/></svg>Clients</a>
+    <a href="settings.html"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#i-settings"/></svg>Settings</a>
+  </nav>
+
+</body>
+</html>
